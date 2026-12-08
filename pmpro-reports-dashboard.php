@@ -128,8 +128,12 @@ function pmprordb_add_rewrite_rule() {
 	add_rewrite_rule( '^pmpro-reports-dashboard/images/icon-750.png$', 'index.php?pmpro_reports_action=icon750', 'top' );
 	add_rewrite_rule( '^pmpro-reports-dashboard/images/icon-1024.png$', 'index.php?pmpro_reports_action=icon1024', 'top' );
 	add_rewrite_rule( '^pmpro-reports-dashboard', 'index.php?pmpro_reports_action=dashboard', 'top' );
-	
-	flush_rewrite_rules();
+
+	// Only flush the rewrite rules if ours haven't been saved yet.
+	$rules = get_option( 'rewrite_rules' );
+	if ( get_option( 'permalink_structure' ) && ( ! is_array( $rules ) || ! isset( $rules['^pmpro-reports-dashboard'] ) ) ) {
+		flush_rewrite_rules( false );
+	}
 }
 add_action( 'init', 'pmprordb_add_rewrite_rule' );
 
