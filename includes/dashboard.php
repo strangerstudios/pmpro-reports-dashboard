@@ -14,6 +14,7 @@
 	<script type="text/javascript">
 		// Set up some global variables for the JS.
 		const homeURL = "<?php echo esc_url( home_url() ); ?>";
+		const ajaxURL = "<?php echo esc_url( admin_url( 'admin-ajax.php' ) ); ?>";
 		const loginURL = "<?php echo esc_url( wp_login_url( '/pmpro-reports-dashboard/?waitforlogin=1' ) ); ?>";
 		const spinnerURL = "<?php echo esc_url( plugins_url( 'images/loading.gif?ver=' . VERSION, dirname( __FILE__ ) ) );?>";
 		// ID of the current user if they can view reports, 0 otherwise. Cached reports are only shown to this user.

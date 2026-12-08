@@ -167,7 +167,7 @@ function pmprordb_add_links_report_page() {
 	?>
 	<script>
 		jQuery(document).ready(function() {
-			jQuery('.memberships_page_pmpro-reports .pmpro_admin-pmpro-reports h1').append(' <a id="pmprordb-view-mobile" class="page-title-action" href="<?php echo esc_url( site_url( '/pmpro-reports-dashboard/' ) ); ?>" target="_blank"><?php echo esc_html__( 'View Mobile Reports', 'pmpro-reports-dashboard' ); ?></a>');
+			jQuery('.memberships_page_pmpro-reports .pmpro_admin-pmpro-reports h1').append(' <a id="pmprordb-view-mobile" class="page-title-action" href="<?php echo esc_url( home_url( '/pmpro-reports-dashboard/' ) ); ?>" target="_blank"><?php echo esc_html__( 'View Mobile Reports', 'pmpro-reports-dashboard' ); ?></a>');
 		});
 	</script>
 	<?php
@@ -183,7 +183,7 @@ add_action( 'admin_head', 'pmprordb_add_links_report_page' );
  */
 function pmprordb_add_action_links( $links ) {
     $new_links = array(
-        '<a href="' . esc_url( site_url( '/pmpro-reports-dashboard/' ) ) . '" title="' . esc_attr( __( 'View Reports', 'pmpro-reports-dashboard' ) ) . '">' . __( 'View Reports', 'pmpro-reports-dashboard' ) . '</a>',
+        '<a href="' . esc_url( home_url( '/pmpro-reports-dashboard/' ) ) . '" title="' . esc_attr( __( 'View Reports', 'pmpro-reports-dashboard' ) ) . '">' . __( 'View Reports', 'pmpro-reports-dashboard' ) . '</a>',
     );
     return array_merge( $new_links, $links );
 }
@@ -197,7 +197,7 @@ function pmprordb_redirect_old_url() {
 		return;
 	}
 	
-	wp_redirect( site_url( '/pmpro-reports-dashboard/' ) ); // phpcs:ignore WordPress.Security.SafeRedirect.wp_redirect_wp_redirect -- Fixed same-site path; wp_safe_redirect() only allows the home_url() host and would fall back to wp-admin if site_url() uses a different host.
+	wp_redirect( home_url( '/pmpro-reports-dashboard/' ) ); // phpcs:ignore WordPress.Security.SafeRedirect.wp_redirect_wp_redirect -- Fixed same-site path.
 	exit;
 }
 add_action( 'init', 'pmprordb_redirect_old_url' );
