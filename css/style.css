@@ -238,3 +238,23 @@ button.refresh-all:disabled {
 .pmpro_report-button a:hover {
 	background: var(--pmpro--color--blue-darkest);
 }
+
+/**
+ * Small screens: tighten spacing so report tables fit on phones.
+ */
+@media (max-width: 600px) {
+	.ajax-reports-pwa {
+		padding-left: 15px;
+		padding-right: 15px;
+	}
+
+	table {
+		font-size: 14px;
+	}
+
+	thead th,
+	tbody th,
+	tbody td {
+		padding: var(--pmpro--spacing--small);
+	}
+}
