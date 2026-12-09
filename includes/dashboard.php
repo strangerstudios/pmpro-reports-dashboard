@@ -2,7 +2,7 @@
 	if ( ! defined( 'ABSPATH' ) ) {
 		exit;
 	}
-	define( 'VERSION', 'rc2' );
+	define( 'VERSION', 'rc3' );
 ?>
 <html>
 	<head>
