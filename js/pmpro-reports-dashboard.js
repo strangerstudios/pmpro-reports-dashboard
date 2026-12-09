@@ -62,7 +62,7 @@ function fetchReports(name, title) {
 	// Load report via AJAX.
 	jQuery.ajax({
 		async: true,
-		url: '/wp-admin/admin-ajax.php',
+		url: ajaxURL,
 		type: 'GET',
 		data: { 'report_name': name, 'action':'pmpro_reports_ajax'},
 		dataType: 'html',
@@ -110,7 +110,7 @@ function checkLoginAndLoadContent() {
 	// Check if logged in and load appropriate content.
 	jQuery.ajax({
 		async: false,
-		url: '/wp-admin/admin-ajax.php',
+		url: ajaxURL,
 		type: 'GET',
 		data: { 'action':'pmpro_reports_check_login'},
 		cache: false,
@@ -126,7 +126,7 @@ function checkLoginAndLoadContent() {
 				if ( reports === false ) {
 					jQuery.ajax({
 						async: false,
-						url: '/wp-admin/admin-ajax.php',
+						url: ajaxURL,
 						type: 'GET',
 						data: { 'action':'pmpro_reports_list'},
 						dataType: 'json',

@@ -19,7 +19,7 @@ self.addEventListener('install', function(event) {
 // Cache and return requests.
 self.addEventListener('fetch', function(event) {
 	// Never cache AJAX requests. They are unique per request and include report data.
-	if (event.request.url.indexOf('/wp-admin/admin-ajax.php') !== -1) {
+	if (event.request.url.indexOf('admin-ajax.php') !== -1) {
 		return;
 	}
 
