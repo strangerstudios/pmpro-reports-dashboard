@@ -1,4 +1,4 @@
-var CACHE_NAME = 'pmpro-reports-dashboard-v2-rc1';
+var CACHE_NAME = 'pmpro-reports-dashboard-v3-rc1';
 var urlsToCache = [
 	'/wp-includes/js/jquery/jquery.js',
 	'/wp-content/plugins/pmpro-reports-dashboard/js/pmpro-reports-dashboard.js'
