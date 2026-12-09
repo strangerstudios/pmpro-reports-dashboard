@@ -2,9 +2,9 @@
 Contributors: strangerstudios
 Tags: pmpro, reports, admin, mobile reports
 Requires at least: 5.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.3
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 
 == Description ==
 A streamlined membership site reports dashboard designed for mobile and responsive screens that loads outside of your WordPress admin.
@@ -25,6 +25,12 @@ Simply install and activate the plugin and the reports dashboard will be added t
 Please post it in the issues section of GitHub and we'll fix it as soon as we can. Thanks for helping. https://github.com/strangerstudios/pmpro-reports-dashboard/issues
 
 == Changelog ==
+
+= 1.0.3 - 2026-12-09 =
+* ENHANCEMENT: Rewrite rules are now flushed only when the dashboard's rules are missing instead of on every page load. #20 (@dparker1005)
+* BUG FIX: Report tables on the mobile reports dashboard now fit on phone-width screens. #19 (@dparker1005)
+* BUG FIX: The mobile reports dashboard header link now reads "Back to admin", matching where it goes. #21 (@dparker1005)
+* BUG FIX: Fixed the mobile reports dashboard on sites where WordPress is installed in its own directory. #22 (@dparker1005)
 
 = 1.0.2 - 2026-10-01 =
 * SECURITY: Improved sanitization and escaping throughout the plugin to resolve Plugin Check security findings. #18 (@dparker1005)
