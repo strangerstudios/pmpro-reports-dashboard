@@ -2,24 +2,24 @@
 # This file is distributed under the same license as the Paid Memberships Pro - Mobile Reports Dashboard Add On plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Paid Memberships Pro - Mobile Reports Dashboard Add On 1.0.2\n"
-"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
-"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-10-01T16:53:41+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"Last-Translator: Paid Memberships Pro <info@paidmembershipspro.com>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-09T18:23:32+00:00\n"
+"Project-Id-Version: Paid Memberships Pro - Mobile Reports Dashboard Add On 1.0.3\n"
+"Report-Msgid-Bugs-To: info@paidmembershipspro.com\n"
 "X-Domain: pmpro-reports-dashboard\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
 msgid "Paid Memberships Pro - Reports Dashboard Add On"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: pmpro-reports-dashboard.php
+#: pmpro-reports-dashboard.php:7
 msgid "https://www.paidmembershipspro.com/add-ons/responsive-reports-dashboard/"
 msgstr ""
 
@@ -28,85 +28,97 @@ msgid "Responsive Membership Reports Dashboard for Administrator and Membership 
 msgstr ""
 
 #. Author of the plugin
-#: pmpro-reports-dashboard.php
+#: pmpro-reports-dashboard.php:13
 #: includes/dashboard.php:40
 #: includes/dashboard.php:108
+#: includes/dashboard.php:109
 msgid "Paid Memberships Pro"
 msgstr ""
 
 #. Author URI of the plugin
-#: pmpro-reports-dashboard.php
+#: pmpro-reports-dashboard.php:15
 msgid "https://www.paidmembershipspro.com"
 msgstr ""
 
 #: pmpro-reports-dashboard.php:85
 #: pmpro-reports-dashboard.php:178
 #: pmpro-reports-dashboard.php:186
+#: pmpro-reports-dashboard.php:192
 msgid "View Reports"
 msgstr ""
 
 #: pmpro-reports-dashboard.php:102
 #: pmpro-reports-dashboard.php:207
 #: pmpro-reports-dashboard.php:215
+#: pmpro-reports-dashboard.php:221
 msgid "View Documentation"
 msgstr ""
 
 #: pmpro-reports-dashboard.php:102
 #: pmpro-reports-dashboard.php:207
 #: pmpro-reports-dashboard.php:215
+#: pmpro-reports-dashboard.php:221
 msgid "Docs"
 msgstr ""
 
 #: pmpro-reports-dashboard.php:103
 #: pmpro-reports-dashboard.php:208
 #: pmpro-reports-dashboard.php:216
+#: pmpro-reports-dashboard.php:222
 msgid "Visit Customer Support Forum"
 msgstr ""
 
 #: pmpro-reports-dashboard.php:103
 #: pmpro-reports-dashboard.php:208
 #: pmpro-reports-dashboard.php:216
+#: pmpro-reports-dashboard.php:222
 msgid "Support"
 msgstr ""
 
 #. Plugin Name of the plugin
-#: pmpro-reports-dashboard.php
+#: pmpro-reports-dashboard.php:5
 msgid "Paid Memberships Pro - Mobile Reports Dashboard Add On"
 msgstr ""
 
 #. Description of the plugin
-#: pmpro-reports-dashboard.php
+#: pmpro-reports-dashboard.php:9
 msgid "Streamlined membership site reports dashboard designed for mobile and responsive screens."
 msgstr ""
 
 #: includes/dashboard.php:23
 #: includes/dashboard.php:28
+#: includes/dashboard.php:29
 #, php-format
 msgid "Last Updated: %s at %s."
 msgstr ""
 
 #: includes/dashboard.php:24
 #: includes/dashboard.php:29
+#: includes/dashboard.php:30
 msgid "Refresh"
 msgstr ""
 
 #: includes/dashboard.php:25
 #: includes/dashboard.php:30
+#: includes/dashboard.php:31
 msgid "You do not have permission to view this dashboard."
 msgstr ""
 
 #: includes/dashboard.php:26
 #: includes/dashboard.php:31
+#: includes/dashboard.php:32
 msgid "You must be logged in to view reports."
 msgstr ""
 
 #: includes/dashboard.php:27
 #: includes/dashboard.php:32
+#: includes/dashboard.php:33
 msgid "Log in now to access this dashboard."
 msgstr ""
 
 #: includes/dashboard.php:36
 #: includes/dashboard.php:104
+#: includes/dashboard.php:105
 msgid "Loading reports dashboard..."
 msgstr ""
 
@@ -117,28 +129,38 @@ msgstr ""
 
 #: pmpro-reports-dashboard.php:162
 #: pmpro-reports-dashboard.php:170
+#: pmpro-reports-dashboard.php:176
 msgid "View Mobile Reports"
 msgstr ""
 
 #: pmpro-reports-dashboard.php:225
 #: pmpro-reports-dashboard.php:233
+#: pmpro-reports-dashboard.php:239
 msgid "You do not have permissions to perform this action."
 msgstr ""
 
 #: pmpro-reports-dashboard.php:232
 #: pmpro-reports-dashboard.php:240
+#: pmpro-reports-dashboard.php:246
 msgid "Invalid report name."
 msgstr ""
 
 #: pmpro-reports-dashboard.php:246
 #: pmpro-reports-dashboard.php:254
+#: pmpro-reports-dashboard.php:260
 msgid "You must log in to view the mobile reports dashboard."
 msgstr ""
 
 #: includes/dashboard.php:33
+#: includes/dashboard.php:34
 msgid "Could not refresh. Showing last saved data."
 msgstr ""
 
 #: includes/dashboard.php:34
+#: includes/dashboard.php:35
 msgid "Could not load the latest reports."
+msgstr ""
+
+#: includes/dashboard.php:112
+msgid "Back to admin"
 msgstr ""
