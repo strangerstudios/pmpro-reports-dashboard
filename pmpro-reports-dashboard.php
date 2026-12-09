@@ -130,6 +130,8 @@ function pmprordb_add_rewrite_rule() {
 	add_rewrite_rule( '^pmpro-reports-dashboard', 'index.php?pmpro_reports_action=dashboard', 'top' );
 
 	// Only flush the rewrite rules if ours haven't been saved yet.
+	// This only checks for the last rule above. If you add or change rules, update this check
+	// (e.g. to look for the new rule) so existing sites flush once and pick them up.
 	$rules = get_option( 'rewrite_rules' );
 	if ( get_option( 'permalink_structure' ) && ( ! is_array( $rules ) || ! isset( $rules['^pmpro-reports-dashboard'] ) ) ) {
 		flush_rewrite_rules( false );
