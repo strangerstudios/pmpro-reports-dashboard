@@ -107,8 +107,8 @@
 		<div class="header" style="display: none;">
 			<img alt="<?php esc_attr_e( 'Paid Memberships Pro', 'pmpro-reports-dashboard' ); ?>" src="<?php echo esc_url( plugins_url( 'images/icon-white-transparent.png?ver=' . PMPRORD_VERSION, dirname( __FILE__ ) ) );?>" />
 			<?php
-				// Show a link back to the site.
-				printf( '<a href="%s" class="admin-link">%s</a>', esc_url( admin_url() ), esc_attr__( 'Back to site', 'pmpro-reports-dashboard' ) );
+				// Show a link back to the WordPress admin.
+				printf( '<a href="%s" class="admin-link">%s</a>', esc_url( admin_url() ), esc_html__( 'Back to admin', 'pmpro-reports-dashboard' ) );
 			?>
 		</div>
 	
