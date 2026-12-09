@@ -2,7 +2,7 @@
 	if ( ! defined( 'ABSPATH' ) ) {
 		exit;
 	}
-	define( 'VERSION', 'rc3' );
+	define( 'PMPRORD_VERSION', 'rc3' );
 ?>
 <html>
 	<head>
@@ -10,12 +10,12 @@
 	<meta name="theme-color" content="#0C3D54">
 	<meta name="robots" content="noindex">
 	<link rel="manifest" href="/pmpro-reports-dashboard/manifest.json">
-	<link rel="stylesheet" href="<?php echo esc_url( plugins_url( 'css/style.css?ver=' . VERSION, dirname( __FILE__ ) ) );?>" type="text/css">
+	<link rel="stylesheet" href="<?php echo esc_url( plugins_url( 'css/style.css?ver=' . PMPRORD_VERSION, dirname( __FILE__ ) ) );?>" type="text/css">
 	<script type="text/javascript">
 		// Set up some global variables for the JS.
 		const homeURL = "<?php echo esc_url( home_url() ); ?>";
 		const loginURL = "<?php echo esc_url( wp_login_url( '/pmpro-reports-dashboard/?waitforlogin=1' ) ); ?>";
-		const spinnerURL = "<?php echo esc_url( plugins_url( 'images/loading.gif?ver=' . VERSION, dirname( __FILE__ ) ) );?>";
+		const spinnerURL = "<?php echo esc_url( plugins_url( 'images/loading.gif?ver=' . PMPRORD_VERSION, dirname( __FILE__ ) ) );?>";
 		// ID of the current user if they can view reports, 0 otherwise. Cached reports are only shown to this user.
 		const pmprordUser = <?php echo ( current_user_can( 'manage_options' ) || current_user_can( 'pmpro_reports' ) ) ? (int) get_current_user_id() : 0; ?>;
 		
@@ -96,16 +96,16 @@
 		};
 	</script>
 	<script type='text/javascript' src='<?php echo esc_url( includes_url( 'js/jquery/jquery.js') );?>' defer></script>
-	<script type='text/javascript' src='<?php echo esc_url( plugins_url( 'js/corechart.js?ver=' . VERSION, dirname( __FILE__ ) ) );?>' defer></script>
-	<script type='text/javascript' src='<?php echo esc_url( plugins_url( 'js/pmpro-reports-dashboard.js?ver=' . VERSION, dirname( __FILE__ ) ) );?>' defer></script>
+	<script type='text/javascript' src='<?php echo esc_url( plugins_url( 'js/corechart.js?ver=' . PMPRORD_VERSION, dirname( __FILE__ ) ) );?>' defer></script>
+	<script type='text/javascript' src='<?php echo esc_url( plugins_url( 'js/pmpro-reports-dashboard.js?ver=' . PMPRORD_VERSION, dirname( __FILE__ ) ) );?>' defer></script>
 	</head>	
 	<body <?php body_class() ?>>
 		<div class="preloader-wrapper logo">
-			<img class="preloader" alt="<?php esc_attr_e( 'Loading reports dashboard...', 'pmpro-reports-dashboard' ); ?>" src="<?php echo esc_url( plugins_url( 'images/loading-logo.gif?ver=' . VERSION, dirname( __FILE__ ) ) );?>" />
+			<img class="preloader" alt="<?php esc_attr_e( 'Loading reports dashboard...', 'pmpro-reports-dashboard' ); ?>" src="<?php echo esc_url( plugins_url( 'images/loading-logo.gif?ver=' . PMPRORD_VERSION, dirname( __FILE__ ) ) );?>" />
 		</div>
 
 		<div class="header" style="display: none;">
-			<img alt="<?php esc_attr_e( 'Paid Memberships Pro', 'pmpro-reports-dashboard' ); ?>" src="<?php echo esc_url( plugins_url( 'images/icon-white-transparent.png?ver=' . VERSION, dirname( __FILE__ ) ) );?>" />
+			<img alt="<?php esc_attr_e( 'Paid Memberships Pro', 'pmpro-reports-dashboard' ); ?>" src="<?php echo esc_url( plugins_url( 'images/icon-white-transparent.png?ver=' . PMPRORD_VERSION, dirname( __FILE__ ) ) );?>" />
 			<?php
 				// Show a link back to the site.
 				printf( '<a href="%s" class="admin-link">%s</a>', esc_url( admin_url() ), esc_attr__( 'Back to site', 'pmpro-reports-dashboard' ) );
